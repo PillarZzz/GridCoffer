@@ -1,0 +1,22 @@
+# Build and local tests
+/build/
+/tests/run-*/
+/tests/Checks.exe
+/tests/v11/
+/.vs/
+__pycache__/
+*.pyc
+*.user
+*.tmp
+Thumbs.db
+
+# Personal vaults, keys, backups and exported account lists
+*.kdbx
+*.kdb
+*.keyx
+*.key
+*.pfx
+*.pem
+*.csv
+.env
+账号本.lock
