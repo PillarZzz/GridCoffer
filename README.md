@@ -39,4 +39,4 @@ py -3 build.py
 
 ## 许可证
 
-方格匣的程序代码按 GNU GPL 第 2 版或更新版本（`GPL-2.0-or-later`）发布。仓库附有 [完整许可](COPYING.txt) 和 [第三方组件与图标说明](THIRD_PARTY.md)。
+方格匣的程序代码按 GNU GPL 第 2 版或更新版本（`GPL-2.0-or-later`）发布。仓库附有 [GPL 许可全文](LICENSE)、[KeePass 原始版权声明](COPYING.txt) 和 [第三方组件与图标说明](THIRD_PARTY.md)。
